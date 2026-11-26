@@ -1,0 +1,129 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fira+Code:wght@400;500&family=Outfit:wght@400;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Fira Code", ui-monospace, SFMono-Regular, monospace;
+  --font-display: "Outfit", sans-serif;
+  
+  --color-deep-dark: #050505;
+  --color-neon-blue: #4D77FF;
+  --color-neon-purple: #9D4DFF;
+}
+
+:root {
+  background-color: var(--color-deep-dark);
+  color: #e2e8f0;
+}
+
+body {
+  font-family: var(--font-sans);
+  overflow: hidden;
+  height: 100%;
+}
+
+.gradient-text {
+  background: linear-gradient(90deg, #FFFFFF 0%, #4D77FF 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.impact-text {
+  background: linear-gradient(90deg, #4D77FF 0%, #9D4DFF 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 0 8px rgba(77, 119, 255, 0.4));
+}
+
+html {
+  scroll-behavior: smooth;
+  height: 100%;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(5, 5, 15, 0.5);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(77, 119, 255, 0.2);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(77, 119, 255, 0.4);
+}
+
+.text-glow {
+  text-shadow: 0 0 30px rgba(255, 255, 255, 0.1), 0 0 10px rgba(0, 0, 0, 0.5);
+}
+
+.glow-btn-primary {
+  box-shadow: 0 0 20px rgba(77, 119, 255, 0.3);
+}
+
+.glow-btn-primary:hover {
+  box-shadow: 0 0 30px rgba(77, 119, 255, 0.5);
+}
+
+.glow-dot {
+  box-shadow: 0 0 15px #4D77FF, 0 0 30px #4D77FF;
+}
+
+.skill-card {
+  background: rgba(15, 23, 42, 0.4);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(77, 119, 255, 0.3);
+  box-shadow: 0 0 20px rgba(77, 119, 255, 0.1), inset 0 0 20px rgba(77, 119, 255, 0.05);
+  transition: all 0.3s ease;
+}
+
+.skill-card:hover {
+  border-color: rgba(77, 119, 255, 0.6);
+  box-shadow: 0 0 30px rgba(77, 119, 255, 0.2), inset 0 0 30px rgba(77, 119, 255, 0.1);
+  transform: translateY(-5px);
+}
+
+.terminal-card {
+  background: rgba(15, 23, 42, 0.6);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(99, 102, 241, 0.2);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
+}
+
+.blog-card {
+  background: rgba(15, 23, 42, 0.3);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(77, 119, 255, 0.15);
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.contact-card {
+  background: rgba(15, 23, 42, 0.4);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(77, 119, 255, 0.2);
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.5), 0 0 20px rgba(77, 119, 255, 0.05);
+}
+
+.input-field {
+  background: rgba(15, 23, 42, 0.5);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: white;
+  transition: all 0.3s ease;
+}
+
+.input-field:focus {
+  border-color: rgba(77, 119, 255, 0.5);
+  outline: none;
+  background: rgba(15, 23, 42, 0.8);
+  box-shadow: 0 0 15px rgba(77, 119, 255, 0.1);
+}
+
+.contact-info-icon {
+  background: rgba(77, 119, 255, 0.1);
+  border: 1px solid rgba(77, 119, 255, 0.2);
+  color: #4D77FF;
+}

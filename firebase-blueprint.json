@@ -1,0 +1,40 @@
+{
+  "entities": {
+    "Candidate": {
+      "title": "Candidate",
+      "description": "A candidate extracted from a resume",
+      "type": "object",
+      "properties": {
+        "name": { "type": "string", "description": "Full name of the candidate" },
+        "score": { "type": "string", "description": "Match score percentage" },
+        "skills": { "type": "array", "items": { "type": "string" }, "description": "Extracted skills" },
+        "experience": { "type": "string", "description": "Years of experience" },
+        "userId": { "type": "string", "description": "ID of the user who uploaded the resume" },
+        "createdAt": { "type": "string", "format": "date-time", "description": "When the resume was processed" }
+      },
+      "required": ["name", "score", "skills", "experience", "userId", "createdAt"]
+    },
+    "Stats": {
+      "title": "Stats",
+      "description": "Aggregated stats for the recruiter dashboard",
+      "type": "object",
+      "properties": {
+        "totalResumes": { "type": "number" },
+        "shortlisted": { "type": "number" },
+        "avgMatchScore": { "type": "number" },
+        "processingTime": { "type": "string" }
+      },
+      "required": ["totalResumes", "shortlisted", "avgMatchScore", "processingTime"]
+    }
+  },
+  "firestore": {
+    "candidates": {
+      "schema": { "$ref": "#/entities/Candidate" },
+      "description": "Collection of screened candidates"
+    },
+    "stats": {
+      "schema": { "$ref": "#/entities/Stats" },
+      "description": "Dashboard statistics"
+    }
+  }
+}
