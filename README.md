@@ -84,7 +84,7 @@ I believe in learning by building, experimenting with new technologies, and cont
 
 - **Email:** rupeshreddy013@gmail.com
 - **LinkedIn:** [Mucheli Rupesh Reddy](https://linkedin.com/in/mucheli-rupesh-reddy)
-- **Portfolio:** Add your live portfolio URL here.
+- **Portfolio:** https://rupeshreddy013-hash.github.io/MUCHELI-RUPESH-REDDY-PORTFOLIO/#home 
 - **GitHub:** Explore my repositories and projects.
 
 ---
