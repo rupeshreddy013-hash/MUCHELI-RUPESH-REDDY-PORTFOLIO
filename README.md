@@ -9,13 +9,15 @@ I enjoy exploring how AI, data engineering, and software development can solve r
 - 🎓 B.Tech in Artificial Intelligence & Machine Learning
 - 💻 Interested in Data Engineering, AI/ML, and Generative AI
 - 🚀 Building practical AI-powered applications
-- 🏆 Smart India Hackathon 2025 Winner
+- 🏆 Smart India Hackathon 2025 Participant
 - 🌱 Currently exploring AI agents, cloud technologies, and scalable systems.
 - 🎯 Goal: Build technology products that create meaningful global impact.
 
 ---
 
 ## 🛠️ Technical Skills
+
+Proficiency varies; I am currently learning several of these technologies.
 
 | Category | Technologies |
 |---|---|
@@ -51,7 +53,7 @@ Exploring practical applications involving Python, SQL, data processing, analyti
 
 ## 🏆 Achievements
 
-- 🥇 Smart India Hackathon 2025 Winner – AI Innovation.
+- 🥇 Smart India Hackathon 2025 Participant – AI Innovation.
 - 🥇 First Prize – MBU Technical Fest, Voice of Bharat.
 - 🌐 InterLink Global Ambassador.
 - 💼 Web Development Intern – Career Smith.
